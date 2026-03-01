@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu des Couleurs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="conteneur-jeu">
+        <div id="zone-jeu" class="panneau-arrondi">
+            <h2 id="message-bravo"></h2>
+            <div id="boite-aux-formes">
+                </div>
+        </div>
+        <div id="ecran-fin" class="panneau-arrondi cache">
+            <h1 id="message-final">🎉 BRAVO ! 🎉</h1>
+            <button onclick="location.reload()">REJOUER</button>
+        </div>
+    </div>
+
+    <audio id="son-rouge" src="audio/rouge.mp3"></audio>
+    <audio id="son-vert" src="audio/vert.mp3"></audio>
+    <audio id="son-bleu" src="audio/bleu.mp3"></audio>
+    <audio id="son-jaune" src="audio/jaune.mp3"></audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

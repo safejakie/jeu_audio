@@ -1,0 +1,30 @@
+body { 
+    background: #E0F7FA; font-family: sans-serif; 
+    text-align: center; 
+    padding-top: 50px; 
+}
+.panneau-arrondi { 
+    background: white; 
+    display: inline-block; 
+    padding: 20px; 
+    border-radius: 20px; 
+}
+.figure { 
+    width: 100px; 
+    height: 100px; margin: 
+    10px; display: inline-block; 
+    cursor: pointer; 
+    border-radius: 15px; 
+    border: 5px solid #FFF; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+}
+.cache { 
+    display: none; 
+}
+button { 
+    padding: 15px 30px; 
+    background: #FF4081; 
+    color: white; 
+    border: none; 
+    border-radius: 50px; 
+    cursor: pointer; }
